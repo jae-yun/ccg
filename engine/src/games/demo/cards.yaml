@@ -1,0 +1,124 @@
+# Demo game — two identical 10-card decks.
+# Each card's sole effect triggers when it is played to the table:
+# deal 1 damage to the opponent.
+
+cards:
+  - id: "demo-01"
+    name: "Card One"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 1
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-02"
+    name: "Card Two"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 2
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-03"
+    name: "Card Three"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 3
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-04"
+    name: "Card Four"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 4
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-05"
+    name: "Card Five"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 5
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-06"
+    name: "Card Six"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 6
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-07"
+    name: "Card Seven"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 7
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-08"
+    name: "Card Eight"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 8
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-09"
+    name: "Card Nine"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 9
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
+
+  - id: "demo-10"
+    name: "Card Ten"
+    type: "Basic"
+    traits: []
+    keywords: []
+    attributes:
+      value: 10
+    effects:
+      - trigger: "forced"
+        event: "cardPlayed"
+        effect: "deal_damage(opponent, 1)"
